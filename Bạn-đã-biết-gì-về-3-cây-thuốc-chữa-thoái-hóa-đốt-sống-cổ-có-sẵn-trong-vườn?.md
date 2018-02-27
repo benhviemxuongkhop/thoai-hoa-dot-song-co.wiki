@@ -14,6 +14,7 @@ Thoái hóa đốt sống là cổ bệnh xương khớp hầu như ai cũng m�
 1/ Cây cỏ xước
 
 Cỏ xước là cây mọc hoang, bạn có thể dễ dàng tìm thấy ở quanh nhà, nhất là những khu vực nông thôn, công trường hay khu đất bỏ hoang. Cỏ xước là cây thuốc chữa thoái hóa đốt sống cổ rất tốt được nhiều người áp dụng.
+
 ![](https://uphinhnhanh.com/images/2018/02/27/cay-co-xuoc.jpg)
 
 Tác dụng của cỏ xước là hỗ trợ điều trị hiệu quả các bệnh đau nhức xương khớp, tê bì chân tay, giúp khí huyết lưu thông, mạnh gân. Đây là bài thuốc được y học cổ truyền công nhận và khuyên nên áp dụng để điều trị bệnh.
@@ -38,6 +39,7 @@ Cách sử dụng lá lốt làm cây thuốc chữa thoái hóa đốt sống c
 - Mỗi ngày lấy khoảng 100gr mỗi vị cho vào ấm sắc nước uống, có thể cho thêm ít gừng tươi cho dễ uống.
 
 - Kiên trì thực hiện trong khoảng 20 ngày bệnh sẽ hết.
+
 ![](https://uphinhnhanh.com/images/2018/02/27/cay-thuoc-chua-thoai-hoa-dot-song-co.jpg)
 
 3/ Trà hoa cúc
