@@ -51,5 +51,5 @@ Trên đây là những mẹo chữa thoái hóa đốt sống cổ hiệu quả
 
  Xem thêm thuốc chữa thoái hóa đốt sống cổ: [https://medium.com/@benhviemxuongkhop/4-b%C3%A0i-thu%E1%BB%91c-ch%E1%BB%AFa-tho%C3%A1i-h%C3%B3a-%C4%91%E1%BB%91t-s%E1%BB%91ng-c%E1%BB%95-c%E1%BB%A7a-nh%C3%A0-h%E1%BB%8D-%C4%91%E1%BB%97-minh-67534a09470d](https://medium.com/@benhviemxuongkhop/4-b%C3%A0i-thu%E1%BB%91c-ch%E1%BB%AFa-tho%C3%A1i-h%C3%B3a-%C4%91%E1%BB%91t-s%E1%BB%91ng-c%E1%BB%95-c%E1%BB%A7a-nh%C3%A0-h%E1%BB%8D-%C4%91%E1%BB%97-minh-67534a09470d)
 
-Hay các hình ảnh về bệnh thoái hóa đốt sông cổ: ![https://www.scoop.it/t/thoai-hoa-ot-song-c](https://www.scoop.it/t/thoai-hoa-ot-song-c)
+Hay các phương pháp vật lý trị  liệu chữa bệnh thoái hóa đốt sông cổ: [https://www.youtube.com/channel/UCCc_mWr--1LbM6VlZOtL2gg/playlists?view_as=subscriber](https://www.youtube.com/channel/UCCc_mWr--1LbM6VlZOtL2gg/playlists?view_as=subscriber)
 
